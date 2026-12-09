@@ -1,47 +1,49 @@
-# Hi, ich bin Christopher 👋
+# Hi, ich bin Christopher
 
-**Product Owner & E-Commerce Automatisierer aus Krefeld**
+**Migration und Automatisierung für KMU und Onlinehändler, aus Krefeld.**
 
-Ich sitze zwischen Business und Tech – und das ist genau mein Vorteil.  
-Ich nehme Anforderungen auf, priorisiere sie und setze sie oft direkt selbst um.  
-Mit n8n, Synesty Studio und KI-gestütztem Coding automatisiere ich manuelle Prozesse und verbinde digitale Systeme nahtlos miteinander.
+Deine Systeme sollen für dich arbeiten, nicht umgekehrt. Ich ziehe Shops und CRMs sauber um und verbinde Systeme mit n8n, damit Daten nicht mehr von Hand hin und her kopiert werden.
 
----
-
-## 🚀 Was ich mache
-
-- **Workflow-Automatisierung** mit n8n & Synesty Studio → 13 produktive Automations, ~20h/Woche Zeitersparnis
-- **E-Commerce Management** auf Shopware 6 & Shopify – inkl. Webshop-Relaunch & Shop-Features
-- **KI-gestütztes Coding** mit Claude Code für individuelle Lösungen ohne langen Entwicklungsumweg
-- **Product Ownership** – vom Backlog bis zur fertigen Umsetzung, Scrum-erfahren
+Geprüfter Fachwirt im E-Commerce (IHK), 6 Jahre Praxis zwischen Business und Tech: Product Owner, Shop-Relaunch mit Datenmigration, Schnittstellen und Backlogs.
 
 ---
 
-## 🛠️ Tech & Tools
+## Was ich mache
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white&logoSize=auto)
-![Synesty](https://img.shields.io/badge/Synesty%20Studio-Integration-blue?style=flat-square)
-![Shopify](https://img.shields.io/badge/shopify-8DB543?style=for-the-badge&logo=Shopify&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JSON](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)
-![Visual Studios Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-Projektmanagement-7b68ee?style=flat-square)
+- **Shop-Migration** – z. B. Shopware 5 zu Shopify oder Shopware 6, mit Produkten, Kunden, Bestellungen und 301-Weiterleitungen. Der alte Shop bleibt online, bis der neue abgenommen ist.
+- **CRM-Migration** – Kontakte, Firmen, Deals und Notizen aus Excel, HubSpot, Pipedrive, Salesforce oder Zoho ins neue CRM, mit Testmigration und Vollständigkeitsprüfung.
+- **Automatisierung mit n8n** – Shop, CRM, Buchhaltung und E-Mail verbinden, auf Wunsch mit KI. Das setze ich zusammen mit meinem Partner WhatAboutWork um.
+- **Betreuung nach dem Umzug** – Care-Pakete, damit nach dem Go-live nichts liegen bleibt.
+
+Festpreise, kostenloses Erstgespräch, Geld-zurück-Garantie bei Migrationen.
 
 ---
 
-## 💼 Aktuell
+## Woran ich gerade baue
 
-- 🏢 **Product Owner & E-Com-Manager** @ mobene Unternehmensgruppe
-- 🚀 **E-Commerce & Automatisierung** @ cStack-Solutions *(selbstständig)*
+- **[hellysystems.de](https://hellysystems.de)** – meine Website, gebaut mit Astro
+- **Wocus** – mein eigenes CRM für Anfragen, Kunden und Projekte, mit Supabase und n8n auf dem eigenen Server
+- Viele kleine n8n-Workflows, die mir und meinen Kunden Handarbeit abnehmen
 
 ---
 
-## 📫 Kontakt
+## Tech & Tools
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/christopher-h-70697629b)
-[![Freelancer](https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=Freelancer&logoColor=white)](https://www.freelancer.de/u/cstacksolutions?sb=t)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@cstack-solutions.de)
-[![Website](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://cstack-solutions.de)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![Shopware](https://img.shields.io/badge/Shopware-189EFF?style=for-the-badge&logo=shopware&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+---
+
+## Kontakt
+
+[![Website](https://img.shields.io/badge/hellysystems.de-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hellysystems.de)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christopher-h-n8n)
+[![Termin](https://img.shields.io/badge/Erstgespräch_buchen-292929?style=for-the-badge&logo=caldotcom&logoColor=white)](https://cal.com/hellysystems/erstgespraech)
+[![E-Mail](https://img.shields.io/badge/E--Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christopher@hellysystems.de)
